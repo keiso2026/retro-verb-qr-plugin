@@ -99,8 +99,8 @@ Copyright (C) 2026 keiso
 ターミナルで次の2行を実行してください。
 
 ```sh
-xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/"Retro Verb QR.vst3"
-xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/"Retro Verb QR.component"
+xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/VST3/\"Retro Verb QR.vst3\"
+xattr -dr com.apple.quarantine ~/Library/Audio/Plug-Ins/Components/\"Retro Verb QR.component\"
 ```
 
 ### 5. DAW で確認する
